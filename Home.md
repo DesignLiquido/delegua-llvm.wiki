@@ -10,4 +10,3 @@ Bem-vindo à wiki do **delegua-llvm**, o compilador canônico de Delégua para b
 - [[Exceções]]: `tente`, `pegue`, `finalmente` e `falhar`.
 - [[Gerenciamento de memória (ARC)|Gerenciamento-de-memória]]: contagem automática de referências, `@fraco` e depuração de memória.
 - [[Benchmarks]]: comparação de desempenho com C e Rust.
-
